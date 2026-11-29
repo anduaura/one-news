@@ -1,4 +1,48 @@
 {
+  "2026-11-29": {
+    "top": {
+      "headline": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+      "summary": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss"
+    },
+    "soccer": {
+      "headline": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+      "summary": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss"
+    },
+    "us": {
+      "headline": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+      "summary": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens"
+    },
+    "world": {
+      "headline": "Israeli leadership rivals to hold critical talks to break election deadlock",
+      "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
+    },
+    "business": {
+      "headline": "Faisal Islam: Why Trump's new tariffs are less of a threat",
+      "summary": "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss"
+    },
+    "tech": {
+      "headline": "Pensions and benefits services still down after 'cyber incident'",
+      "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss"
+    },
+    "science": {
+      "headline": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+      "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss"
+    }
+  },
   "2026-11-28": {
     "top": {
       "headline": "Millions lose access to benefits and pensions services after 'cyber incident'",
