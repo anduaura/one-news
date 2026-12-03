@@ -1,4 +1,48 @@
 {
+  "2026-12-03": {
+    "top": {
+      "headline": "Duke and Duchess of Sussex denied extra police protection",
+      "summary": "A government spokesperson said it could not comment on individual security cases, but arrangements were \"rigorous and proportionate\".",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c63dg0793zyvo?at_medium=RSS&at_campaign=rss"
+    },
+    "soccer": {
+      "headline": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
+      "summary": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss"
+    },
+    "us": {
+      "headline": "'No parent should have to fight this hard' says Nolan Wells' mother",
+      "summary": "Nolan Wells' parents, Elmore Wonsley and Christine Wells-Wonsley, say the initial investigation into the death of their 18-year-old son has left them with more questions than answers",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6060762/nolan-wells-parents-elmore-wonsley-christine-wonsley-death-congress-investigation"
+    },
+    "world": {
+      "headline": "Rubio warns Ukraine war risks spreading into other countries",
+      "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+    },
+    "business": {
+      "headline": "Petrol prices fall 16p in November in biggest monthly drop on record",
+      "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss"
+    },
+    "tech": {
+      "headline": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
+      "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+    },
+    "science": {
+      "headline": "Call for water pollution plan to be approved",
+      "summary": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo?at_medium=RSS&at_campaign=rss"
+    }
+  },
   "2026-12-01": {
     "top": {
       "headline": "Power of attorney expert tried to seize control of elderly sisters' money, BBC finds",
