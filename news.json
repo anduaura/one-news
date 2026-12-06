@@ -1,4 +1,48 @@
 {
+  "2026-12-06": {
+    "top": {
+      "headline": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+      "summary": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss"
+    },
+    "soccer": {
+      "headline": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+      "summary": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss"
+    },
+    "us": {
+      "headline": "Trump administration releases hundreds of unredacted USAID documents",
+      "summary": "The Trump administration has released hundreds of unredacted documents from the U.S. Agency for International Development, which was gutted at the start of President Trump's second term.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6064910/trump-administration-releases-hundreds-of-unredacted-usaid-documents"
+    },
+    "world": {
+      "headline": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss"
+    },
+    "business": {
+      "headline": "Business secretary warns against laws to slow AI development",
+      "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
+    },
+    "tech": {
+      "headline": "Hits, misses and hidden gems - the games that made 2026",
+      "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss"
+    },
+    "science": {
+      "headline": "Five celestial events to look out for this winter",
+      "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss"
+    }
+  },
   "2026-12-05": {
     "top": {
       "headline": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
