@@ -1,4 +1,48 @@
 {
+  "2026-12-09": {
+    "top": {
+      "headline": "Authorities warn adding BBC levy to council tax could see non-payment rise",
+      "summary": "Andy Burnham says during Prime Minister's Questions he was open to various options to fund the BBC, including adding a fixed charge to household bills or council tax.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss"
+    },
+    "soccer": {
+      "headline": "Norwich City boss Clement diagnosed with cancer",
+      "summary": "Norwich City head coach Philippe Clement announces he has been diagnosed with pancreatic cancer and he will have an \"extended period of medical leave\" from the Championship club.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss"
+    },
+    "us": {
+      "headline": "Hacks on water facilities more widespread than previously thought, new research finds",
+      "summary": "Cybersecurity experts say that hackers who compromised hundreds of water treatment facilities across the U.S. over the summer hit thousands of industrial devices in more than two dozen countries.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research"
+    },
+    "world": {
+      "headline": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+    },
+    "business": {
+      "headline": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss"
+    },
+    "tech": {
+      "headline": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+      "summary": "Other personal information including names and dates of birth was compromised in the incident.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss"
+    },
+    "science": {
+      "headline": "Elephant grave offers rare glimpse into life of early humans",
+      "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss"
+    }
+  },
   "2026-12-08": {
     "top": {
       "headline": "World on borrowed time with AI safety, Microsoft warns",
