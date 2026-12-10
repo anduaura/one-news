@@ -1,4 +1,48 @@
 {
+  "2026-12-10": {
+    "top": {
+      "headline": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+    },
+    "soccer": {
+      "headline": "'We knew how to exploit their DNA' - how Mourinho undid Arsenal's press",
+      "summary": "Jose Mourinho's tactics pay off as Real Madrid beat Arsenal in the Champions League.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmq8l10qykl3o?at_medium=RSS&at_campaign=rss"
+    },
+    "us": {
+      "headline": "The once-unthinkable idea gaining traction in college sports: collective bargaining",
+      "summary": "The idea of unionizing college athletes has long been dismissed as impractical. But as Congress debates a reform bill, one men's basketball team has put collective bargaining in the spotlight.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6071661/collective-bargaining-college-sports-ncaa"
+    },
+    "world": {
+      "headline": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+    },
+    "business": {
+      "headline": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+    },
+    "tech": {
+      "headline": "ChatGPT spots man is having stroke in chat about tech support",
+      "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss"
+    },
+    "science": {
+      "headline": "Second terminal to reopen at Holyhead Port in the new year",
+      "summary": "The UK's second largest port has faced disruption for more than two years, partly due to weather damage.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss"
+    }
+  },
   "2026-12-09": {
     "top": {
       "headline": "Authorities warn adding BBC levy to council tax could see non-payment rise",
