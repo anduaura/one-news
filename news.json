@@ -1,4 +1,48 @@
 {
+  "2026-12-11": {
+    "top": {
+      "headline": "Burnham releases list of 54 events showing dealings with Manchester City",
+      "summary": "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\".",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss"
+    },
+    "soccer": {
+      "headline": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
+      "summary": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss"
+    },
+    "us": {
+      "headline": "Police came to their house 55 times. No crime had been committed there.",
+      "summary": "Patrick Tomlinson and his wife, Niki Robinson, were swatted \u2014 when police show up, armed, due to a fake call alleging a crime \u2014 55 times in three years, as part of an online harassment campaign.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6011503/police-came-to-their-house-55-times-no-crime-had-been-committed-there"
+    },
+    "world": {
+      "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+    },
+    "business": {
+      "headline": "Ryanair reports data breach, affecting half a million passengers",
+      "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+    },
+    "tech": {
+      "headline": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
+    },
+    "science": {
+      "headline": "Rare bats get \u00a3260k home renovation to protect species",
+      "summary": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss"
+    }
+  },
   "2026-12-10": {
     "top": {
       "headline": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
