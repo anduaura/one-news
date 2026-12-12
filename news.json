@@ -1,4 +1,48 @@
 {
+  "2026-12-12": {
+    "top": {
+      "headline": "Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700",
+      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+    },
+    "soccer": {
+      "headline": "Man City draw with Chelsea in six-goal thriller after late own goal",
+      "summary": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss"
+    },
+    "us": {
+      "headline": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
+      "summary": "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks"
+    },
+    "world": {
+      "headline": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+    },
+    "business": {
+      "headline": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+    },
+    "tech": {
+      "headline": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+    },
+    "science": {
+      "headline": "Rare bats get \u00a3260,000 home renovation to protect species",
+      "summary": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss"
+    }
+  },
   "2026-12-11": {
     "top": {
       "headline": "Burnham releases list of 54 events showing dealings with Manchester City",
