@@ -1,4 +1,48 @@
 {
+  "2026-12-15": {
+    "top": {
+      "headline": "'We've lived the same stories,' Gis\u00e8le Pelicot tells Joanne Young as they meet for the first time",
+      "summary": "The two women, brought together in Paris by BBC Newsnight, discuss why they spoke out after being drugged and abused by their husbands without their knowledge.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&at_campaign=rss"
+    },
+    "soccer": {
+      "headline": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
+      "summary": "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss"
+    },
+    "us": {
+      "headline": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+      "summary": "The court defied expectations by leaving these laws in Texas and Louisiana alone. In Texas, the law mandates the Commandments in classrooms must be the King James version.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments"
+    },
+    "world": {
+      "headline": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+      "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
+    },
+    "business": {
+      "headline": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
+    },
+    "tech": {
+      "headline": "Will the Nvidia scandal help rival chip makers?",
+      "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss"
+    },
+    "science": {
+      "headline": "New environment minister appointed to tackle climate change challenge",
+      "summary": "Sera Evans, MS for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss"
+    }
+  },
   "2026-12-13": {
     "top": {
       "headline": "Serbia explosion death toll rises to 14 as thousands still displaced",
