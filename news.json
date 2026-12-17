@@ -1,4 +1,48 @@
 {
+  "2026-12-17": {
+    "top": {
+      "headline": "At a glance: What's in Andy Burnham's 10-year plan?",
+      "summary": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss"
+    },
+    "soccer": {
+      "headline": "Will Sheikh Mansour be forced to sell Man City?",
+      "summary": "One name was conspicuous by its absence in the so-called 'circle of trust' for Manchester City's financial wrong-doing - that of owner Sheikh Mansour. Could the IFR still force a sale?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo?at_medium=RSS&at_campaign=rss"
+    },
+    "us": {
+      "headline": "'Walking soccer' keeps athletes on the field into old age",
+      "summary": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging"
+    },
+    "world": {
+      "headline": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+      "summary": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+    },
+    "business": {
+      "headline": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+      "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
+    },
+    "tech": {
+      "headline": "England's esports team crowned champions of Europe",
+      "summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss"
+    },
+    "science": {
+      "headline": "Why it matters that 2026 will become UK's warmest year on record",
+      "summary": "This year will be the UK's warmest on record, but why does that matter and what does it mean for the year ahead",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss"
+    }
+  },
   "2026-12-16": {
     "top": {
       "headline": "Katie Razzall: The new \u00a3150 fee for the BBC will be a tough sell",
