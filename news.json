@@ -1,4 +1,48 @@
 {
+  "2026-12-19": {
+    "top": {
+      "headline": "Cambridge chancellor denies misconduct towards students after university investigation",
+      "summary": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
+    },
+    "soccer": {
+      "headline": "Fernandez v Cherki - Man City's revolving door at number 10",
+      "summary": "BBC Sport analyses the evolution of Manchester City\u2019s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss"
+    },
+    "us": {
+      "headline": "High fuel costs are eating into city budgets, which has a domino effect",
+      "summary": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities"
+    },
+    "world": {
+      "headline": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+    },
+    "business": {
+      "headline": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+      "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss"
+    },
+    "tech": {
+      "headline": "007 will return - James Bond game sequel revealed to be in the works",
+      "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss"
+    },
+    "science": {
+      "headline": "At least 21 killed by mudslide in Peruvian Andes",
+      "summary": "Excessive rain exacerbated by El Ni\u00f1o caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
+    }
+  },
   "2026-12-18": {
     "top": {
       "headline": "Palace statement was 'reasonable', Burnham says",
