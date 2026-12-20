@@ -1,4 +1,48 @@
 {
+  "2026-12-20": {
+    "top": {
+      "headline": "Briefings against King over Lords plan must stop, says No 10",
+      "summary": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
+    },
+    "soccer": {
+      "headline": "Man Utd's January signings need 'mentality for a relegation battle'",
+      "summary": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss"
+    },
+    "us": {
+      "headline": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+      "summary": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports"
+    },
+    "world": {
+      "headline": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+    },
+    "business": {
+      "headline": "I asked an AI bot to make my phone calls. Here's what happened",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
+    },
+    "tech": {
+      "headline": "I asked an AI bot to make my phone calls. Here's what happened",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
+    },
+    "science": {
+      "headline": "Discovering birdsong's secret language during my painful year",
+      "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss"
+    }
+  },
   "2026-12-19": {
     "top": {
       "headline": "Cambridge chancellor denies misconduct towards students after university investigation",
