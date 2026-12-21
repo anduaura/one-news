@@ -1,4 +1,48 @@
 {
+  "2026-12-21": {
+    "top": {
+      "headline": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
+      "summary": "Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss"
+    },
+    "soccer": {
+      "headline": "Striker, centre-back and left-back - rock bottom Man Utd's January transfer plan",
+      "summary": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss"
+    },
+    "us": {
+      "headline": "U.S. Soccer names Roberto Mart\u00ednez as head coach of the men's national team",
+      "summary": "U.S. Soccer has announced Roberto Mart\u00ednez as the next coach of the men's national team. He's taking over for Mauricio Pochettino, who left after the 2026 FIFA World Cup to lead Manchester United.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer"
+    },
+    "world": {
+      "headline": "China threatens measures against US laws to restrict AI chip exports",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+    },
+    "business": {
+      "headline": "China threatens measures against US laws to restrict AI chip exports",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+    },
+    "tech": {
+      "headline": "China threatens measures against US laws to restrict AI chip exports",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+    },
+    "science": {
+      "headline": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+      "summary": "San Vicente has been hit by flash floods as torrential rains associated with El Ni\u00f1o cause rivers to overflow.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss"
+    }
+  },
   "2026-12-20": {
     "top": {
       "headline": "Briefings against King over Lords plan must stop, says No 10",
