@@ -1,4 +1,48 @@
 {
+  "2026-12-25": {
+    "top": {
+      "headline": "Camilla misses traditional service at Sandringham due to flu",
+      "summary": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss"
+    },
+    "soccer": {
+      "headline": "66 goals in 10 games - the most remarkable day in English football history?",
+      "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss"
+    },
+    "us": {
+      "headline": "How 'love thy neighbor' became a political rallying cry",
+      "summary": "The message is known as Jesus'\u00a0 \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry"
+    },
+    "world": {
+      "headline": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+    },
+    "business": {
+      "headline": "Tobacco giant Imperial Brands set to leave UK stock market in \u00a330bn takeover",
+      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
+    },
+    "tech": {
+      "headline": "China threatens reprisals as Trump says he'll sign chip controls law",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+    },
+    "science": {
+      "headline": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+      "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss"
+    }
+  },
   "2026-12-24": {
     "top": {
       "headline": "Ukraine and European allies call for 48-hour truce to extend into January",
