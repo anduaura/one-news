@@ -1,4 +1,48 @@
 {
+  "2026-12-28": {
+    "top": {
+      "headline": "What we know so far about US attack on Cuba",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+    },
+    "soccer": {
+      "headline": "McNulty's Premier League half-term report: How have teams fared so far?",
+      "summary": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss"
+    },
+    "us": {
+      "headline": "Crime keeps falling. Researchers are studying ways to keep it that way",
+      "summary": "It's the fourth straight year of declining crime rates, following an uptick during the pandemic. Crime analysts are working to understand how to harness that energy for the long term.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines"
+    },
+    "world": {
+      "headline": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+    },
+    "business": {
+      "headline": "'I'm not a size 10!' - Your rights to return Christmas presents",
+      "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
+    },
+    "tech": {
+      "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+    },
+    "science": {
+      "headline": "'Fireball' meteor shower to end the year and start 2027",
+      "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss"
+    }
+  },
   "2026-12-27": {
     "top": {
       "headline": "England faces more water restrictions this summer unless heavy rain falls",
