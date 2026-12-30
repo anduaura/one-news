@@ -1,4 +1,48 @@
 {
+  "2026-12-30": {
+    "top": {
+      "headline": "Trump says US talking to Cuba 'on daily basis' after strikes",
+      "summary": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+    },
+    "soccer": {
+      "headline": "Santos goalkeeper and baby son die in speedboat accident",
+      "summary": "Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss"
+    },
+    "us": {
+      "headline": "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve",
+      "summary": "The National Capital Planning Commission plans to consider Trump's golf course and other projects on New Year's Eve, just days before the commission's makeup changes to include more Democrats.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction"
+    },
+    "world": {
+      "headline": "Trump says US talking to Cuba 'on daily basis' after strikes",
+      "summary": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+    },
+    "business": {
+      "headline": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
+      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+    },
+    "tech": {
+      "headline": "Google says cutting-edge AI code stolen in Christmas hack",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+    },
+    "science": {
+      "headline": "Six dead during US East Coast storm as West Coast braces for own disruption",
+      "summary": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
+    }
+  },
   "2026-12-29": {
     "top": {
       "headline": "US strike on Havana in maps and images",
