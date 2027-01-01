@@ -1,4 +1,48 @@
 {
+  "2027-01-01": {
+    "top": {
+      "headline": "Energy bills rise for millions as price cap jumps by 26%",
+      "summary": "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+    },
+    "soccer": {
+      "headline": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+      "summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss"
+    },
+    "us": {
+      "headline": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+      "summary": "The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority in Congress.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans"
+    },
+    "world": {
+      "headline": "Ra\u00fal Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+      "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+    },
+    "business": {
+      "headline": "Energy bills rise for millions as price cap jumps by 26%",
+      "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a \u00a3100 payment.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+    },
+    "tech": {
+      "headline": "Trump signs legislation to ban Chinese cars from US market",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+    },
+    "science": {
+      "headline": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+      "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
+    }
+  },
   "2026-12-31": {
     "top": {
       "headline": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
