@@ -1,4 +1,48 @@
 {
+  "2027-01-02": {
+    "top": {
+      "headline": "Watch: How fresh attacks on Iran by US and Israel have unfolded",
+      "summary": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss"
+    },
+    "soccer": {
+      "headline": "Benitez appointed as Ipswich boss",
+      "summary": "Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss"
+    },
+    "us": {
+      "headline": "Native peoples were taken from New England to Bermuda. Now, they're finding their way back",
+      "summary": "During the 1600s, European colonizers enslaved Indigenous peoples from New England, sending some overseas to Bermuda. Now, their descendants found a way back to each other.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6088181/native-peoples-were-taken-from-new-england-to-bermuda-now-theyre-finding-their-way-back"
+    },
+    "world": {
+      "headline": "What we know about US and Israel's latest strikes on Iran",
+      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
+    },
+    "business": {
+      "headline": "Energy bills rise for millions as price cap jumps by 26%",
+      "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a \u00a3100 payment.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+    },
+    "tech": {
+      "headline": "Trump signs legislation to ban Chinese cars from US market",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+    },
+    "science": {
+      "headline": "Storm Eric brings snow and ice for parts of the UK",
+      "summary": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
+    }
+  },
   "2027-01-01": {
     "top": {
       "headline": "Energy bills rise for millions as price cap jumps by 26%",
